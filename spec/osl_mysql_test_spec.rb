@@ -19,7 +19,7 @@ describe 'osl_mysql_test' do
     it do
       is_expected.to install_mariadb_server_install('osl-mysql-test').with(
         password: 'osl_mysql_test',
-        version: '10.11',
+        version: '11.4',
         setup_repo: false
       )
     end
